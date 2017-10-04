@@ -8,6 +8,6 @@ Die Subscribe ist nicht einfach eine Podcasting-Konferenz.
 
 Die Subscribe ist viel mehr: Eine Konferenz, ein Workshop und ein Community-Treffen für Podcaster:innen, Entwickler:innen, engagierte Hörer:innen, interessierte Forscher:innen und andere aufgeschlossene Menschen, die sich aktiv in die Gestaltung und Zukunft des Podcastings einbringen, sich mit anderen Menschen vernetzen und sich selbst und andere weiterbilden möchten.
 
-Und so ist es tatsächlich: Sowohl in Form von Vorträgen ([Call for Papers](https://frab.das-sendezentrum.de/de/subscribe9/cfp/session/new)) als auch Workshops([Call for Participation](https://sendegate.de/t/subscribe9-workshop-und-themen-planung/5844)) erzeugen sich die Teilnehmer:innen der Subscribe ihr Programm selbst.
+Und so ist es tatsächlich: Sowohl in Form von Vorträgen ([Call for Papers](https://frab.das-sendezentrum.de/de/subscribe9/cfp/session/new)) als auch Workshops ([Call for Participation](https://sendegate.de/t/subscribe9-workshop-und-themen-planung/5844)) erzeugen sich die Teilnehmer:innen der Subscribe ihr Programm selbst.
 
 Der [Ticketverkauf](tickets.subscribe.de/subscribe9/) hat bereits begonnen. Vom österreichischen Podcasting Meetup werden wieder einige Leute mit dabei sein. Anschluss zu finden, sollte also einfach möglich sein :-)
